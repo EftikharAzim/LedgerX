@@ -4,8 +4,6 @@ LedgerX is a self-hosted personal finance web app for tracking income, expenses,
 wallets and budgets. It supports manual entry and CSV imports without requiring
 a bank connection or paid API.
 
-The current web app is maintained on the `codex/modern-ui` branch.
-
 ## Features
 
 - Wallets with starting balances, income, expenses, refunds and transfers.
@@ -26,7 +24,7 @@ On macOS, Docker Desktop provides Docker and Compose; OpenSSL is included.
 Go and Node.js are not required to run the packaged app.
 
 ```sh
-git clone --branch codex/modern-ui https://github.com/EftikharAzim/LedgerX.git
+git clone https://github.com/EftikharAzim/LedgerX.git
 cd LedgerX
 ./scripts/app.sh start
 ```
@@ -49,7 +47,7 @@ development setup.
 
 ### Update an existing installation
 
-From the repository root on `codex/modern-ui`:
+From the repository root on `main`:
 
 ```sh
 ./scripts/app.sh backup
