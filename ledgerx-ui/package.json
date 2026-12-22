@@ -40,6 +40,6 @@
   "description": "LedgerX personal finance web app.",
   "license": "ISC",
   "overrides": {
-    "minimatch": "11.0.1"
+    "minimatch": "11.0.21"
   }
 }

@@ -9,7 +9,7 @@ COPY ledgerx-ui/ ./
 # Always use the same origin; local frontend .env files must never enter a build.
 RUN VITE_API_BASE_URL= npm run build
 
-FROM golang:1.26.10 AS build
+FROM golang:1.26.12 AS build
 WORKDIR /src
 ENV GOMAXPROCS=4
 COPY go.mod go.sum ./

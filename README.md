@@ -62,7 +62,7 @@ restore instructions and configuration options.
 
 ## Development
 
-Requirements: Go 1.26.10, Node.js 24, Docker and Compose v2.
+Requirements: Go 1.26.12, Node.js 24, Docker and Compose v2.
 
 From the repository root:
 
